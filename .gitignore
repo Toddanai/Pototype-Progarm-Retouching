@@ -1,0 +1,14 @@
+.venv/
+models/
+logs/
+.temp/
+__pycache__/
+*.py[cod]
+*.onnx
+*.pt
+*.pth
+*.bin
+*.jpg
+*.jpeg
+*.png
+*.webp
